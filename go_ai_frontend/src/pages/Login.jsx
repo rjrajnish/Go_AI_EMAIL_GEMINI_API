@@ -1,0 +1,2 @@
+import React from 'react'
+export default function Login(){ return (<div className="flex items-center justify-center h-[70vh]"><div className="card w-full max-w-md"><h2 className="text-2xl font-semibold mb-3">Log in</h2><input className="w-full p-3 border rounded mb-3" placeholder="Email"/><input className="w-full p-3 border rounded mb-3" placeholder="Password" type="password"/><button className="w-full bg-indigo-600 text-white py-3 rounded">Log In</button></div></div>) }

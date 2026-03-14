@@ -1,0 +1,8 @@
+{
+  "name": "go-ai-email-gemini-api-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "node ./scripts/dev.js",
+    "dev:check": "node --check ./scripts/dev.js"
+  }
+}
